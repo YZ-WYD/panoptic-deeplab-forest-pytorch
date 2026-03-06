@@ -1,0 +1,123 @@
+# ===================== Python 通用忽略规则 =====================
+# 字节编译/优化文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C扩展
+*.so
+
+# IDE配置（PyCharm等）
+.idea/
+
+# 打包/分发文件
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# 安装日志
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 测试/覆盖率报告
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# 翻译文件
+*.mo
+*.pot
+
+# Django/Flask/Scrapy 相关
+*.log
+local_settings.py
+db.sqlite3
+instance/
+.webassets-cache
+.scrapy
+
+# 文档构建
+docs/_build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 虚拟环境
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# mypy缓存
+.mypy_cache/
+
+# ===================== 项目专属忽略规则 =====================
+# 忽略指定文件夹（核心）
+# 1. 忽略datasets文件夹，但保留forest.py（根据实际路径调整！）
+# 如果forest.py路径是 dataloaders/datasets/forest.py，就用下面这三行：
+dataloaders/datasets/
+!dataloaders/datasets/
+!dataloaders/datasets/forest.py
+
+# 如果forest.py直接在根目录的datasets/下，替换成这三行：
+# datasets/
+# !datasets/
+# !datasets/forest.py
+
+# 2. 完全忽略以下文件夹（所有内容）
+original_data/
+results/
+run/
+workdir/
+
+# ===================== 兜底忽略（非代码文件） =====================
+# 图片/数据文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+*.svg
+*.csv
+*.xlsx
+*.xml
+*.json
+
+# 压缩包/日志/权重
+*.zip
+*.tar.gz
+*.log
+*.pth
+*.tar
+*.aux
